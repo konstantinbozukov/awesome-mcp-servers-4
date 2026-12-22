@@ -1,0 +1,21 @@
+name: Edge Signals
+slug: edge-signals
+url: https://github.com/konstantinbozukov/edge-signals-kits
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Hosted remote MCP server and x402 HTTP API for AI agents: live EVM gas
+  (single and multi-chain), token risk and graded token verdicts, trade preflight,
+  wallet and ERC-20 balances, token prices and price history, a crypto news brief,
+  Polymarket odds and DeFi funding signals. Hosted at `https://signals.edge.report/mcp`
+  (Streamable HTTP; no key or account to connect). `tools/list` is free and includes
+  a free market pulse tool; paid tools answer with an x402 payment challenge and are
+  charged per call in USDC on Base ($0.001-$0.16). The public repo holds client kits
+  and docs (MIT); the server source is not public.'
+tags:
+- official
+- read-only
+- hosted
+- crypto
+list: mcp-servers
+added: '2026-12-22'
+category_order: 15
