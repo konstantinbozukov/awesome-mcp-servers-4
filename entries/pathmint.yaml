@@ -1,0 +1,22 @@
+name: Pathmint
+slug: pathmint
+url: https://github.com/konstantinbozukov/edge-signals-kits
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: 'Hosted remote MCP server and x402 HTTP API that checks an x402 seller
+  before an agent pays: live or dead ping of the paid URL, listing check against
+  the live 402 price and payee, seller payment history, Messari gate, pay clearance,
+  and a seller-vet bundle that returns TRUSTED, CAUTION or FAIL with a score from
+  0 to 100. Hosted at `https://pathmint.edge.report/mcp` (Streamable HTTP; no key or
+  account to connect). `tools/list` is free and includes a free probe tool; paid tools
+  answer with an x402 payment challenge and are charged per call in USDC on Base
+  ($0.01-$0.55). The public repo holds client kits and docs (MIT); the server source
+  is not public.'
+tags:
+- official
+- read-only
+- hosted
+- crypto
+list: mcp-servers
+added: '2026-12-22'
+category_order: 15
